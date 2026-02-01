@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Dede Ari</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f5f5f5;
+            color: #000;
+        }
+
+        .container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 40px 50px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .header h1 {
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .contact-info {
+            font-size: 0.75em;
+            line-height: 1.3;
+        }
+
+        .contact-info a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 18px;
+        }
+
+        h2 {
+            font-size: 0.95em;
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-transform: none;
+            border-bottom: 1px solid #000;
+            padding-bottom: 3px;
+        }
+
+        h3 {
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+
+        .profile-text {
+            text-align: justify;
+            font-size: 0.75em;
+            line-height: 1.4;
+        }
+
+        .section-item {
+            margin-bottom: 12px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .date {
+            font-size: 0.75em;
+            font-style: normal;
+            white-space: nowrap;
+            margin-left: 15px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 0.8em;
+            margin-bottom: 2px;
+        }
+
+        .company {
+            font-size: 0.75em;
+            margin-bottom: 3px;
+        }
+
+        .edu-info {
+            font-size: 0.75em;
+            line-height: 1.4;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 3px;
+        }
+
+        li {
+            font-size: 0.75em;
+            margin-bottom: 3px;
+            line-height: 1.3;
+        }
+
+        /* Skills section */
+        .skill-category {
+            margin-bottom: 10px;
+        }
+
+        .skill-category h3 {
+            font-size: 0.8em;
+            margin-bottom: 5px;
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3px 15px;
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .skill-grid li {
+            font-size: 0.75em;
+            padding: 2px 0;
+        }
+
+        .skill-grid li:before {
+            content: "• ";
+            margin-right: 5px;
+        }
+
+        .skill-list {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .skill-list li {
+            font-size: 0.75em;
+            padding: 2px 0;
+        }
+
+        .skill-list li:before {
+            content: "• ";
+            margin-right: 5px;
+        }
+
+        /* Certificate list */
+        .certificate-list {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .certificate-list li {
+            font-size: 0.75em;
+            padding: 3px 0;
+            line-height: 1.3;
+        }
+
+        .certificate-list li:before {
+            content: "• ";
+            margin-right: 5px;
+        }
+
+        @media print {
+            body {
+                background-color: #fff;
+            }
+            .container {
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+                padding: 30px 20px;
+            }
+            .header h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Dede Ari</h1>
+            <div class="contact-info">
+                +6282110985103 | <a href="mailto:dedeari006@gmail.com">dedeari006@gmail.com</a> | <a href="https://linkedin.com/in/dede-ari-70a328247/" target="_blank">linkedin.com/in/dede-ari-70a328247/</a>
+            </div>
+        </div>
+
+        <section id="profil">
+            <h2>Profil</h2>
+            <p class="profile-text">
+                Lulusan Program Studi Sistem Informasi Universitas Bani Saleh dengan pengalaman solid dalam 
+                pengembangan dan perancangan sistem informasi. Menguasai teknologi PHP (Laravel/CodeIgniter), 
+                JavaScript, arsitektur MVC, dan manajemen basis data MySQL. Berpengalaman membangun antarmuka 
+                web yang responsif, user-friendly, dan memenuhi standar industri. Memiliki kemampuan analitis 
+                yang kuat serta dapat bekerja secara efektif baik secara mandiri maupun kolaboratif dalam tim. 
+                Berkomitmen untuk terus mengembangkan kompetensi profesional dan berkontribusi optimal dalam 
+                industri teknologi informasi.
+            </p>
+        </section>
+
+        <section id="pendidikan">
+            <h2>Riwayat Pendidikan</h2>
+            <div class="section-item">
+                <div class="section-header">
+                    <h3>Universitas Bani Saleh</h3>
+                    <span class="date">2021 - 2025</span>
+                </div>
+                <div class="edu-info">
+                    S1 Sistem Informasi | IPK(3.70)<br>
+                    Mata kuliah relevan: Pemrograman, Rekayasa Perangkat Lunak, Pemrograman Web, Manajemen Basis Data
+                </div>
+            </div>
+        </section>
+
+        <section id="pengalaman">
+            <h2>Pengalaman</h2>
+            
+            <div class="section-item">
+                <div class="job-title">WEBSITE DEVELOPER (Pelatihan)</div>
+                <ul>
+                    <li>Mengembangkan sistem informasi pendataan mahasiswa dengan fitur manajemen data akademik dan laporan komprehensif</li>
+                </ul>
+                <div style="text-align: right; margin-top: 3px;">
+                    <span class="date">Feb - Jun 2022</span>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="job-title">WEBSITE DEVELOPER (Pelatihan)</div>
+                <ul>
+                    <li>Membangun platform blog dengan sistem manajemen konten (CMS) yang intuitif dan responsif</li>
+                </ul>
+                <div style="text-align: right; margin-top: 3px;">
+                    <span class="date">Ags - Des 2022</span>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="job-title">WEBSITE DEVELOPER (Pelatihan)</div>
+                <ul>
+                    <li>Berkolaborasi dalam tim untuk mengembangkan sistem informasi rumah sakit dengan fitur manajemen pasien dan rekam medis</li>
+                </ul>
+                <div style="text-align: right; margin-top: 3px;">
+                    <span class="date">Feb - Jun 2023</span>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="job-title">WEBSITE DEVELOPER (Pelatihan)</div>
+                <ul>
+                    <li>Berkolaborasi dalam pengembangan sistem penunjang keputusan (DSS) dengan implementasi algoritma dan analisis data</li>
+                </ul>
+                <div style="text-align: right; margin-top: 3px;">
+                    <span class="date">Mei - Jun 2024</span>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="job-title">WEBSITE DEVELOPER (Magang)</div>
+                <div class="company">Koperasi Karyawan Salam</div>
+                <ul>
+                    <li>Mengembangkan sistem kasir berbasis web dengan antarmuka responsif dan fungsionalitas lengkap untuk operasional harian</li>
+                </ul>
+                <div style="text-align: right; margin-top: 3px;">
+                    <span class="date">Nov - Des 2024</span>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="job-title">WEBSITE DEVELOPER (Tugas Akhir)</div>
+                <ul>
+                    <li>Merancang dan mengimplementasikan sistem point of sales (POS) terintegrasi dengan fitur manajemen inventori dan pelaporan</li>
+                </ul>
+                <div style="text-align: right; margin-top: 3px;">
+                    <span class="date">Mar - Jul 2025</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="organisasi">
+            <h2>Pengalaman Organisasi</h2>
+            <div class="section-item">
+                <div class="section-header">
+                    <h3>SYNTAX COMMUNITY</h3>
+                    <span class="date">Jun 2020 - Jun 2021</span>
+                </div>
+                <div class="job-title">Sekretaris Organisasi</div>
+                <ul>
+                    <li>Menyelenggarakan program pelatihan berkelanjutan dalam bidang web development untuk meningkatkan kompetensi anggota komunitas</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="sertifikat">
+            <h2>Sertifikat Keahlian</h2>
+            <ul class="certificate-list">
+                <li>Junior/Associate Data Scientist - Badan Nasional Sertifikasi Profesi</li>
+                <li>Java Programming - Oracle Academy</li>
+                <li>Database Programming - Oracle Academy</li>
+            </ul>
+        </section>
+
+        <section id="keahlian">
+            <h2>Keahlian</h2>
+            
+            <div class="skill-category">
+                <h3>Teknis</h3>
+                <ul class="skill-grid">
+                    <li>HTML & CSS</li>
+                    <li>MySQL</li>
+                    <li>Excel</li>
+                    <li>JavaScript</li>
+                    <li>Laravel</li>
+                    <li>Figma</li>
+                    <li>Tailwind</li>
+                    <li>PHP</li>
+                    <li>Bootstrap</li>
+                </ul>
+            </div>
+
+            <div class="skill-category">
+                <h3>Non-teknis</h3>
+                <ul class="skill-list">
+                    <li>Kemampuan pembelajaran dan adaptasi yang cepat</li>
+                    <li>Etos kerja tinggi dan dedikasi</li>
+                    <li>Pemikiran analitis dan kritis</li>
+                    <li>Pengambilan keputusan yang efektif</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
